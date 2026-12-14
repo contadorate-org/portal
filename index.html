@@ -52,7 +52,16 @@ nav a{transition:opacity 150ms ease-out,background-color 150ms ease-out}
 nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
 
 /* Hero */
-.hero{background:linear-gradient(rgba(38,36,33,.68),rgba(38,36,33,.68)),url("assets/fondo-contable-foto.jpg") center/cover no-repeat var(--brand);color:var(--brand-ink);border-bottom:4px double var(--gold)}
+/* Hero claro: foto en duotono a la derecha que se desvanece hacia el alabastro */
+.hero{background:linear-gradient(90deg,var(--paper) 42%,rgba(246,244,239,0) 78%),url("assets/fondo-contable-foto.jpg") right center/cover no-repeat var(--paper);color:var(--ink);border-bottom:4px solid var(--gold)}
+.hero .eyebrow{color:var(--accent)}
+.hero p{color:var(--muted);opacity:1}
+.hero .badges{color:var(--ink)}
+.hero .badges svg{color:var(--accent)}
+.hero h1{color:var(--ink)}
+.search label{color:var(--ink);opacity:1}
+.search input{background:#fff;color:var(--ink);border-color:var(--line)}
+.search input::placeholder{color:var(--muted);opacity:1}
 .hero .wrap{padding-block:40px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end}
 .hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.08;margin:10px 0 14px;text-wrap:balance}
 .hero p{margin:0;max-width:52ch;opacity:.85}
