@@ -143,6 +143,14 @@ aside{display:flex;flex-direction:column;gap:16px;min-width:0}
 .smm .up.hi{color:var(--accent);font-weight:600}
 footer{background:var(--brand);color:var(--brand-ink);font-size:13px}
 footer .wrap{padding-block:26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;opacity:.85}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-block:44px 34px;border-bottom:1px solid rgba(246,244,239,.14)}
+.foot h4{margin:0 0 12px;font-family:var(--f-display);font-weight:400;font-size:18px;color:var(--gold)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.foot p{margin:0;opacity:.85;max-width:38ch}
+.foot-base{padding-block:18px;font-size:12.5px;opacity:.75}
+@media (max-width:640px){.foot{grid-template-columns:1fr}}
 
 @media (max-width:880px){
   .hero .wrap{grid-template-columns:1fr;gap:24px;padding-block:28px 32px}
@@ -262,9 +270,33 @@ footer .wrap{padding-block:26px;display:flex;justify-content:space-between;gap:1
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© <span id="yr">2026</span> Contador'ate · Accounting And Tax (A&amp;T)</span>
-    <span>El acceso a cada aplicación requiere el usuario y la clave asignados por la firma. · <a href="admin.html">Administración</a></span>
+  <div class="wrap" style="display:block;padding:0">
+    <div class="foot">
+      <div>
+        <img src="assets/logo-simbolo.png" alt="" width="56" height="57" style="display:block;margin-bottom:14px">
+        <p>Asesorías contables y financieras en Dosquebradas, Risaralda. Contadores públicos para empresas y personas del Eje Cafetero.</p>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="https://wa.me/573122138734" target="_blank" rel="noopener">WhatsApp · 312 213 8734</a></li>
+          <li>Dosquebradas, Risaralda</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Menú</h4>
+        <ul>
+          <li><a href="#aplicaciones">Aplicaciones</a></li>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <span>© <span id="yr">2026</span> Contador'ate · Accounting And Tax (A&amp;T)</span>
+      <span>El acceso a cada aplicación requiere el usuario y la clave asignados por la firma. · <a href="admin.html">Administración</a></span>
+    </div>
   </div>
 </footer>
 
