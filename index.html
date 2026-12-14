@@ -56,6 +56,9 @@ nav a:hover{opacity:1;background:rgba(255,255,255,.08)}
 .hero .wrap{padding-block:40px 48px;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end}
 .hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.08;margin:10px 0 14px;text-wrap:balance}
 .hero p{margin:0;max-width:52ch;opacity:.85}
+.hero .badges{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 0;padding:0;list-style:none;font-size:14px;font-weight:600}
+.hero .badges li{display:inline-flex;align-items:center;gap:8px}
+.hero .badges svg{width:16px;height:16px;color:var(--gold);flex:none}
 .search{display:flex;flex-direction:column;gap:8px}
 .search label{font-size:13px;opacity:.8}
 .search input{width:100%;font:inherit;font-size:17px;padding:14px 16px;border-radius:8px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:var(--brand-ink)}
@@ -117,6 +120,7 @@ aside{display:flex;flex-direction:column;gap:16px;min-width:0}
 .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--line)}
 .svc{padding:18px 18px 18px 0;border-bottom:1px solid var(--line)}
 .svc h4{margin:0 0 4px;font-size:16px}
+.svc .svc-n{display:block;font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--accent);margin-bottom:10px}
 .svc p{margin:0;font-size:14px;color:var(--muted)}
 
 .cta .cta-in{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding-block:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
@@ -172,6 +176,7 @@ footer .wrap{padding-block:26px;display:flex;justify-content:space-between;gap:1
         <span class="eyebrow">Portal de clientes</span>
         <h1>Sus herramientas contables, en un solo lugar.</h1>
         <p>Ingrese a las aplicaciones de facturación, arrendamientos, estados financieros y demás programas que Contador'ate desarrolla para su empresa. Aquí también publicamos noticias tributarias y recordatorios.</p>
+        <ul class="badges" aria-label="Razones de confianza"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Contadores públicos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Atención personalizada</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Herramientas digitales</li></ul>
       </div>
       <div class="search">
         <label for="q">Buscar aplicación</label>
@@ -245,11 +250,11 @@ footer .wrap{padding-block:26px;display:flex;justify-content:space-between;gap:1
     <div class="wrap">
       <div class="sec-head"><div><span class="eyebrow">La firma</span><h2>Servicios</h2></div></div>
       <div class="services">
-        <div class="svc"><h4>Impuestos DIAN</h4><p>Renta, IVA, retención en la fuente e información exógena.</p></div>
-        <div class="svc"><h4>Impuestos municipales</h4><p>ICA, reteICA y exógena municipal en el Eje Cafetero.</p></div>
-        <div class="svc"><h4>Nómina y laboral</h4><p>Liquidación de nómina, prestaciones y documentación bajo el CST.</p></div>
-        <div class="svc"><h4>Estados financieros</h4><p>Preparación bajo NIIF para Pymes, con notas y comparativos.</p></div>
-        <div class="svc"><h4>Desarrollo a la medida</h4><p>Aplicaciones web y libros de Excel para la operación de su empresa.</p></div>
+        <div class="svc"><span class="svc-n">01</span><h4>Impuestos DIAN</h4><p>Renta, IVA, retención en la fuente e información exógena.</p></div>
+        <div class="svc"><span class="svc-n">02</span><h4>Impuestos municipales</h4><p>ICA, reteICA y exógena municipal en el Eje Cafetero.</p></div>
+        <div class="svc"><span class="svc-n">03</span><h4>Nómina y laboral</h4><p>Liquidación de nómina, prestaciones y documentación bajo el CST.</p></div>
+        <div class="svc"><span class="svc-n">04</span><h4>Estados financieros</h4><p>Preparación bajo NIIF para Pymes, con notas y comparativos.</p></div>
+        <div class="svc"><span class="svc-n">05</span><h4>Desarrollo a la medida</h4><p>Aplicaciones web y libros de Excel para la operación de su empresa.</p></div>
       </div>
       <p class="note" style="margin-top:16px">Contadores públicos: Jhon Eduard Quintero Arango, T.P. 130.967-T · Yamile Andrea Martínez Mejía, T.P. 176.572-T · Beatriz Elena Galeano Daza, T.P. 114.522-T</p>
     </div>
