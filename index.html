@@ -471,7 +471,7 @@ async function cargarEnLinea(){
       sb.from("portal_apps").select("nombre,categoria,descripcion,url,icono,orden").order("orden"),
       sb.from("portal_redes").select("red,url,orden").order("orden")
     ]);
-    if(!n.error&&n.data&&n.data.length){NEWS=n.data.map(x=>({fecha:x.fecha,cat:x.categoria,titulo:x.titulo,resumen:x.resumen,detalle:x.detalle}));renderNews();}
+    if(!n.error&&n.data&&n.data.length){const conImagen=NEWS.filter(x=>x.imagen);NEWS=[...n.data.map(x=>({fecha:x.fecha,cat:x.categoria,titulo:x.titulo,resumen:x.resumen,detalle:x.detalle})),...conImagen];renderNews();}
     if(!a.error&&a.data&&a.data.length){APPS=a.data.map(x=>({name:x.nombre,cat:x.categoria,desc:x.descripcion,url:x.url||"",icon:x.icono}));renderApps();}
     if(!r.error&&r.data&&r.data.length){REDES=r.data.map(x=>[x.red,x.url]);renderRedes();}
   }catch(e){/* sin conexión: se quedan las listas de respaldo */}
