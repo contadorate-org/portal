@@ -108,5 +108,5 @@ select * from (values
 where not exists (select 1 from public.portal_noticias);
 
 insert into public.portal_redes (red, url, orden)
-select 'WhatsApp', 'https://wa.me/573225687714', 1
+select 'WhatsApp', 'https://wa.me/573122138734', 1
 where not exists (select 1 from public.portal_redes);
