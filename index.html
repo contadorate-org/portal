@@ -336,6 +336,11 @@ let APPS = [
 
 // Noticias (la más reciente primero). "detalle" es opcional.
 let NEWS = [
+  { fecha:"2026-12-21", cat:"Laboral",
+    titulo:"¿Cuánto cuesta un empleado en 2027?",
+    resumen:"Con salario mínimo proyectado, el costo mensual de un trabajador exonerado es de $3.013.380 ($36.160.560 al año). Sin exoneración sube a $3.273.625 al mes. Cifras proyectadas, pendientes de decreto.",
+    detalle:"Incluye salario y auxilio de transporte, aportes del empleador (pensión 12%, caja de compensación 4%, ARL riesgo I) y prestaciones y vacaciones. Exoneración según el art. 114-1 E.T.",
+    imagen:"assets/infografia-costo-empleado-2027.png" },
   { fecha:"2026-10-28", cat:"Tributario",
     titulo:"Cierre del calendario de renta de personas naturales 2025",
     resumen:"Terminaron los vencimientos de la declaración de renta de personas naturales. Si quedó pendiente, contáctenos para evaluar la presentación extemporánea y la sanción aplicable.",
@@ -429,6 +434,7 @@ function renderNews(){
     return `<article class="item">
       <div class="date"><b>${d}</b>${MESES[+m-1]} ${y}</div>
       <div><span class="tag">${esc(n.cat)}</span><h3>${esc(n.titulo)}</h3><p>${esc(n.resumen)}</p>
+      ${n.imagen?`<img src="${esc(n.imagen)}" alt="Infografía: costo de un empleado en 2027" loading="lazy" style="width:100%;max-width:420px;height:auto;border-radius:10px;margin:12px 0;display:block">`:""}
       ${n.detalle?`<details><summary>Leer más</summary><div>${esc(n.detalle)}</div></details>`:""}</div>
     </article>`}).join("");
 }
